@@ -26,6 +26,5 @@ kable(
   label = "statystyki_opisowe",
   booktabs = TRUE,
   row.names = FALSE,
-  align = c("l", rep("r", 8))
-) %>%
+  align = c("l", rep("r", 8))) %>%
   kable_styling(latex_options = c("hold_position", "scale_down"))
